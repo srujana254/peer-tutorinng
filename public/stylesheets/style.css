@@ -1,0 +1,34 @@
+
+body {
+  padding: 50px;
+  font: 14px "Lucida Grande", Helvetica, Arial, sans-serif;
+  background: #d4fcd4;
+}
+
+a {
+  color: #00B7FF;
+}
+
+.button-group {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 24px;
+  background: #111;
+  color: #fff !important;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s;
+  border: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.btn:hover {
+  background: #333;
+}

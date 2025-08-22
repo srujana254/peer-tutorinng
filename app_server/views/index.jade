@@ -1,0 +1,11 @@
+extends layout
+
+block content
+  h1= title
+  p Welcome to #{title}
+
+  .button-group
+    a(href='/login', class='btn') Login
+    a(href='/student', class='btn') Student
+    a(href='/feedbackform', class='btn') Feedback Form
+    a(href='/service_portal', class='btn') Service Portal
